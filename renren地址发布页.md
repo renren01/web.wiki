@@ -1,3 +1,3 @@
 #  renren最新地址
-##   www.renren01.com   
-##   www.renren101.com
+##   https://www.renren01.com/   
+##   https://www.renren101.com/
